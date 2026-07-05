@@ -1,0 +1,57 @@
+church:
+  name: Example Church
+  website_url: https://examplechurch.org
+  youtube_channel_url: https://www.youtube.com/@examplechurch
+  timezone: America/New_York
+schedule:
+  weekday: Sunday
+  hour: 13
+  minute: 30
+paths:
+  archive_dir: archive
+  work_dir: work
+  reports_dir: reports
+  profile_path: church_profile.yml
+youtube:
+  lookback_days: 8
+  prefer_sermon_only: true
+  sermon_keywords:
+    - sermon
+    - message
+    - teaching
+  livestream_keywords:
+    - live
+    - livestream
+    - worship service
+    - service
+  non_sermon_keywords:
+    - short
+    - announcement
+    - promo
+audio:
+  format: mp3
+  bitrate: 128k
+transcription:
+  engine: local-whisper
+  whisper_command: whisper
+  model: base
+  language: en
+cleanup:
+  mode: local-rules
+  external_command: ''
+  paragraph_sentences: 5
+  preferred_bible_translation: ESV
+cutting:
+  enabled: true
+  min_confidence: 0.7
+  min_minutes_before_sermon: 10
+  start_markers:
+    - open your bibles
+    - turn with me
+    - we're going to be in
+    - good morning church
+  end_markers:
+    - let's pray
+    - let us pray
+    - in jesus name
+    - amen

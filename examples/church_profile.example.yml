@@ -1,0 +1,26 @@
+church_name: Example Church
+website_url: https://examplechurch.org
+youtube_channel_url: https://www.youtube.com/@examplechurch
+known_speakers:
+  - Jane Smith
+  - Robert Johnson
+preferred_terms:
+  sermon: message
+  small_groups: community groups
+  church_family: church family
+glossary:
+  - Example Church
+  - Jane Smith
+  - Robert Johnson
+learned_terms: []
+intro_patterns: []
+outro_patterns: []
+style_notes:
+  - Preserve spoken-word tone.
+  - Prefer readable paragraphs over verbatim caption line breaks.
+  - Do not rewrite the sermon into essay prose.
+archive_observations:
+  last_planned_at: ''
+  known_video_count: 0
+  known_stream_count: 0
+  deduped_count: 0

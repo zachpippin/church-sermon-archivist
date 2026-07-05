@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "church-sermon-archivist"
+version = "0.1.0"
+description = "Local-first YouTube sermon audio and transcript archiving for churches."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Zach Pippin" }
+]
+keywords = ["church", "sermon", "transcription", "youtube", "whisper", "launchd"]
+dependencies = [
+  "beautifulsoup4>=4.12",
+  "python-dateutil>=2.9",
+  "pyyaml>=6.0",
+  "requests>=2.31",
+  "rich>=13.7",
+  "typer>=0.12",
+  "yt-dlp>=2025.1.1"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0"
+]
+
+[project.scripts]
+church-sermon-archivist = "church_sermon_archivist.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
